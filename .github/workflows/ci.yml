@@ -1,0 +1,18 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate manifests
+        working-directory: exercise-1
+        run: bash scripts/check.sh
+      - name: Print repository and commit
+        run: echo "Repository ${GITHUB_REPOSITORY} Commit ${GITHUB_SHA:0:7}"
