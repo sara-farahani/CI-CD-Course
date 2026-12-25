@@ -1,0 +1,4 @@
+# Line 1: the URL of your GitHub repository, for example https://github.com/<you>/<repo>
+#         (add /tree/<branch> if this exercise lives on a branch other than main)
+# Line 2: a fine-grained personal access token with read-only access to that repository
+# Never commit this file: the token is a secret, and the starter's .gitignore already lists it
