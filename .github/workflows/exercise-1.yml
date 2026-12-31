@@ -1,10 +1,16 @@
-name: CI
+name: Exercise 1 - Manifests
 
 on:
   push:
     branches: [main]
+    paths: ['exercise-1/**']
   pull_request:
     branches: [main]
+    paths: ['exercise-1/**']
+
+defaults:
+  run:
+    working-directory: exercise-1
 
 jobs:
   build:
